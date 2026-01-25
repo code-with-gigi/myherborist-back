@@ -66,7 +66,7 @@ class Plant(models.Model):
     )
 
     def __str__(self) -> str:
-        return f"{self.genus.capitalize()} {self.species.lower()} ({self.family.capitalize()})"
+        return f"{str(self.genus).capitalize()} {str(self.species).lower()} ({str(self.family).capitalize()})"
 
 
 class PlantPart(models.TextChoices):

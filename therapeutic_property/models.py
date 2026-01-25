@@ -6,4 +6,4 @@ class TherapeuticProperty(models.Model):
     description = models.CharField(help_text="Defaultly in french")
 
     def __str__(self) -> str:
-        return self.name
+        return str(self.name)
