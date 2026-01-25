@@ -1,0 +1,11 @@
+[project]
+name = "myherborist-back"
+version = "0.1.0"
+description = "Backend to help anyone heal with plant"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "django>=6.0.1",
+    "djangorestframework>=3.16.1",
+    "psycopg2-binary>=2.9.11",
+]
