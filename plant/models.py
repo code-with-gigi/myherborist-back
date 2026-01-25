@@ -48,14 +48,15 @@ class Family(models.TextChoices):
 
 
 class Plant(models.Model):
-    """Describe a plant. 
+    """Describe a plant.
     If not explicitly say differently fields are to be set in latin
     """
-    vernacular_name = models.CharField(help_text='defaultly set in french')
+
+    vernacular_name = models.CharField(help_text="defaultly set in french")
     family = models.CharField(max_length=50, choices=Family.choices)
-    genus = models.CharField(help_text='In latin')
-    species = models.CharField(help_text='In latin')
+    genus = models.CharField(help_text="In latin")
+    species = models.CharField(help_text="In latin")
     is_pharma_free = models.BooleanField(default=False)
 
     def __str__(self) -> str:
-        return f'{self.genus.capitalize()} {self.species.lower()} ({self.family.capitalize()})'
+        return f"{self.genus.capitalize()} {self.species.lower()} ({self.family.capitalize()})"

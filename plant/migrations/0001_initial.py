@@ -4,22 +4,20 @@ from django.db import migrations, models
 
 
 class Migration(migrations.Migration):
-
     initial = True
 
-    dependencies = [
-    ]
+    dependencies = []
 
     operations = [
         migrations.CreateModel(
-            name='Plant',
+            name="Plant",
             fields=[
-                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
-                ('vernacular_name', models.CharField(help_text='defaultly set in french')),
-                ('family', models.CharField(help_text='In latin')),
-                ('genus', models.CharField(help_text='In latin')),
-                ('species', models.CharField(help_text='In latin')),
-                ('is_pharma_free', models.BooleanField(default=False)),
+                ("id", models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name="ID")),
+                ("vernacular_name", models.CharField(help_text="defaultly set in french")),
+                ("family", models.CharField(help_text="In latin")),
+                ("genus", models.CharField(help_text="In latin")),
+                ("species", models.CharField(help_text="In latin")),
+                ("is_pharma_free", models.BooleanField(default=False)),
             ],
         ),
     ]
